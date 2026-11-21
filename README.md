@@ -4,15 +4,6 @@
     <p>把 <a href="https://github.com/MrTangLuyao/Bilibili-thread-ripper">Bilibili-thread-ripper</a> 的<b>多 Range 并发下载</b>移植进 PiliPlus（Flutter 开发的 B 站第三方客户端）</p>
 </div>
 > 
-> ## ✅ 当前推荐版本：`v2.1.4-btr.15`
-> 
-> **本仓库推荐使用最新版**（已解决 `btr.13`/`btr.14` 的「开着 BTR 视频开不了」问题）：
-> 
-> **安卓**：下载 `PiliPlus-BTR-2.1.4-btr.15-arm64.apk`，直接覆盖安装（与本项目历史版本同一签名，无需卸载）。
-> **iOS**：`PiliPlus-BTR-ios-2.1.4-btr.15-unsigned.ipa` 为未签名包，需自行侧载，见 `docs/btr/iOS-安装指南.md`。
-> 
-> 若新版在你的网络下有问题，可回退 `v2.1.4-btr.12`（同签名，可直接覆盖安装）。
-
 > ### ⚠️ 这是个人 fork，不是官方仓库
 > 本仓库是 **[bggRGjQaUbCoE/PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus)** 的个人衍生版，在其基础上**加了两件事**：
 > 用「本地 HTTP 代理 + 多 Range 并发」解决**海外**看 B 站被单连接 CDN 限速导致的「一直转圈、加载卡死」。
