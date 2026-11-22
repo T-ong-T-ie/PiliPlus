@@ -4,7 +4,7 @@
     <p>把 <a href="https://github.com/MrTangLuyao/Bilibili-thread-ripper">Bilibili-thread-ripper</a> 的<b>多 Range 并发下载</b>移植进 PiliPlus（Flutter 开发的 B 站第三方客户端）</p>
 </div>
 
-> ⚠️ 这是个人 fork，不是官方仓库
+> ⚠️ 这是个人 fork，不是官方仓库，
 > 修改包名将应用伪装成b站概念版（蓝色b站），适合未Root的红米K90ProMax
 
 
