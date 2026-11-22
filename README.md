@@ -3,27 +3,10 @@
     <h1>PiliPlus + BTR 多线程加速</h1>
     <p>把 <a href="https://github.com/MrTangLuyao/Bilibili-thread-ripper">Bilibili-thread-ripper</a> 的<b>多 Range 并发下载</b>移植进 PiliPlus（Flutter 开发的 B 站第三方客户端）</p>
 </div>
-> 
-> ### ⚠️ 这是个人 fork，不是官方仓库
-> 本仓库是 **[bggRGjQaUbCoE/PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus)** 的个人衍生版，在其基础上**加了两件事**：
-> 用「本地 HTTP 代理 + 多 Range 并发」解决**海外**看 B 站被单连接 CDN 限速导致的「一直转圈、加载卡死」。
-> 想要官方版本、官方功能说明与官方更新，请前往 **[上游仓库](https://github.com/bggRGjQaUbCoE/PiliPlus)**。
-> 上游的原始 README（含完整功能清单）保留在 **[README-upstream.md](README-upstream.md)**。
+
+> ⚠️ 这是个人 fork，不是官方仓库
 > 修改包名将应用伪装成b站概念版（蓝色b站），适合未Root的红米K90ProMax
 
-<br/>
-
-## 快速导航
-
-| 我想… | 去哪 |
-|---|---|
-| **下载安装 APK** | **[Releases](../../releases)** —— 下载 `.apk` 直接侧载安装（无需 root） |
-| 看这个加速是什么、怎么用 | **[README-BTR.md](README-BTR.md)** |
-| 看技术设计（11 条关键决定 + 实测依据） | **[docs/btr/DESIGN.md](docs/btr/DESIGN.md)** |
-| 看官方版功能说明 | **[README-upstream.md](README-upstream.md)** ／ [上游仓库](https://github.com/bggRGjQaUbCoE/PiliPlus) |
-| 自己编译 / 跑测试 | 见下方「编译与测试」 |
-
-<br/>
 
 ## 和官方版的差别（全部改动）
 
