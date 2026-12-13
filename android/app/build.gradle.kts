@@ -28,8 +28,8 @@ android {
     }
 
     defaultConfig {
-        // 修改为b站包名
-        applicationId = "tv.danmaku.bili"
+        // 修改为b站国际版包名
+        applicationId = "com.bilibili.app.in"
         minSdk = flutter.minSdkVersion
         targetSdk = 37
         versionCode = flutter.versionCode
